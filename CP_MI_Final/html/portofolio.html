@@ -1,0 +1,366 @@
+<!-- html/portofolio.html -->
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Integrasi - Portofolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="beranda.html" class="nav-logo-img">
+                <img src="../assets/logomi.png" alt="Media Integrasi Logo">
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="beranda.html" class="nav-link" data-i18n="nav_home">Beranda</a>
+                <a href="layanan.html" class="nav-link" data-i18n="nav_services">Layanan</a>
+                <a href="portofolio.html" class="nav-link active" data-i18n="nav_portfolio">Portofolio</a>
+                <a href="kontak.html" class="nav-link" data-i18n="nav_contact">Kontak</a>
+            </nav>
+
+            <div class="nav-actions">
+                <select id="langSwitch" class="lang-select" aria-label="Pilih Bahasa">
+                    <option value="id">ID</option>
+                    <option value="en">EN</option>
+                    <option value="ar">AR</option>
+                </select>
+
+                <button id="themeToggle" class="theme-btn" aria-label="Ganti Tema">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+
+                <button id="hamburger" class="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO / HEADER PORTOFOLIO -->
+    <section class="services-hero-section">
+        <div class="container text-center reveal-zoom">
+            <h1 class="services-hero-title">Galeri Karya <span class="text-primary">Terbaik</span></h1>
+            <p class="services-hero-desc">Lebih dari sekadar desain. Ini adalah kumpulan solusi visual yang telah membantu ratusan <em>brand</em> tumbuh dan berkembang.</p>
+        </div>
+    </section>
+
+    <!-- STATS PORTOFOLIO -->
+    <section class="stats-section">
+        <div class="container stats-container">
+            <div class="stat-card reveal-up">
+                <h3><span class="counter" data-target="3200" data-suffix="+">0</span></h3>
+                <p>PROJECT SELESAI</p>
+            </div>
+            <div class="stat-card reveal-up">
+                <h3><span class="counter" data-target="500" data-suffix="+">0</span></h3>
+                <p>CLIENT HAPPY</p>
+            </div>
+            <div class="stat-card reveal-up">
+                <h3><span class="counter" data-target="5" data-suffix=" Thn">0</span></h3>
+                <p>PENGALAMAN</p>
+            </div>
+            <div class="stat-card reveal-up">
+                <h3>24/7</h3>
+                <p>FAST SUPPORT</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI KARYA & FILTER TAB -->
+    <section class="services-grid-section">
+        <div class="container">
+            <!-- Filter Tabs -->
+            <div class="portfolio-tabs reveal-up">
+                <button class="tab-btn active" data-filter="company">COMPANY PROFILE</button>
+                <button class="tab-btn" data-filter="sosmed">KONTEN SOSIAL MEDIA</button>
+                <button class="tab-btn" data-filter="logo">LOGO</button>
+                <button class="tab-btn" data-filter="uiux">UI UX</button>
+            </div>
+
+            <!-- Portfolio Grid Container -->
+            <div class="features-grid portfolio-grid">
+                
+                <!-- KATEGORI: COMPANY PROFILE -->
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="company">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyacompany1.png" alt="Company Profile 1" onclick="openModal(this)">
+                    </div>
+                    <h3>Company Profile 01</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyacompany1.png', 'Company Profile 01')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="company">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyacompany2.png" alt="Company Profile 2" onclick="openModal(this)">
+                    </div>
+                    <h3>Company Profile 02</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyacompany2.png', 'Company Profile 02')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="company">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyacompany3.png" alt="Company Profile 3" onclick="openModal(this)">
+                    </div>
+                    <h3>Company Profile 03</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyacompany3.png', 'Company Profile 03')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="company">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyacompany4.png" alt="Company Profile 4" onclick="openModal(this)">
+                    </div>
+                    <h3>Company Profile 04</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyacompany4.png', 'Company Profile 04')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="company">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyacompany5.png" alt="Company Profile 5" onclick="openModal(this)">
+                    </div>
+                    <h3>Company Profile 05</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyacompany5.png', 'Company Profile 05')">Lihat Detail</button>
+                </div>
+
+                <!-- KATEGORI: KONTEN SOSIAL MEDIA -->
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="sosmed" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyasosmed1.png" alt="Sosial Media 1" onclick="openModal(this)">
+                    </div>
+                    <h3>Sosial Media Desain 01</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyasosmed1.png', 'Sosial Media Desain 01')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="sosmed" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyasosmed2.png" alt="Sosial Media 2" onclick="openModal(this)">
+                    </div>
+                    <h3>Sosial Media Desain 02</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyasosmed2.png', 'Sosial Media Desain 02')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="sosmed" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyasosmed3.png" alt="Sosial Media 3" onclick="openModal(this)">
+                    </div>
+                    <h3>Sosial Media Desain 03</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyasosmed3.png', 'Sosial Media Desain 03')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="sosmed" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyasosmed4.png" alt="Sosial Media 4" onclick="openModal(this)">
+                    </div>
+                    <h3>Sosial Media Desain 04</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyasosmed4.png', 'Sosial Media Desain 04')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="sosmed" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyasosmed5.png" alt="Sosial Media 5" onclick="openModal(this)">
+                    </div>
+                    <h3>Sosial Media Desain 05</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyasosmed5.png', 'Sosial Media Desain 05')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="sosmed" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyasosmed6.png" alt="Sosial Media 6" onclick="openModal(this)">
+                    </div>
+                    <h3>Sosial Media Desain 06</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyasosmed6.png', 'Sosial Media Desain 06')">Lihat Detail</button>
+                </div>
+
+                <!-- KATEGORI: LOGO -->
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="logo" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyalogo1.png" alt="Logo 1" onclick="openModal(this)">
+                    </div>
+                    <h3>Desain Logo 01</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyalogo1.png', 'Desain Logo 01')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="logo" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyalogo2.png" alt="Logo 2" onclick="openModal(this)">
+                    </div>
+                    <h3>Desain Logo 02</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyalogo2.png', 'Desain Logo 02')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="logo" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyalogo3.png" alt="Logo 3" onclick="openModal(this)">
+                    </div>
+                    <h3>Desain Logo 03</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyalogo3.png', 'Desain Logo 03')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="logo" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyalogo4.png" alt="Logo 4" onclick="openModal(this)">
+                    </div>
+                    <h3>Desain Logo 04</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyalogo4.png', 'Desain Logo 04')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="logo" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyalogo5.png" alt="Logo 5" onclick="openModal(this)">
+                    </div>
+                    <h3>Desain Logo 05</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyalogo5.png', 'Desain Logo 05')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="logo" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyalogo6.png" alt="Logo 6" onclick="openModal(this)">
+                    </div>
+                    <h3>Desain Logo 06</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyalogo6.png', 'Desain Logo 06')">Lihat Detail</button>
+                </div>
+
+                <!-- KATEGORI: UI UX -->
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="uiux" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyauiux1.png" alt="UI UX 1" onclick="openModal(this)">
+                    </div>
+                    <h3>UI UX Design 01</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyauiux1.png', 'UI UX Design 01')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="uiux" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyauiux2.png" alt="UI UX 2" onclick="openModal(this)">
+                    </div>
+                    <h3>UI UX Design 02</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyauiux2.png', 'UI UX Design 02')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="uiux" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyauiux3.png" alt="UI UX 3" onclick="openModal(this)">
+                    </div>
+                    <h3>UI UX Design 03</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyauiux3.png', 'UI UX Design 03')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="uiux" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyauiux4.png" alt="UI UX 4" onclick="openModal(this)">
+                    </div>
+                    <h3>UI UX Design 04</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyauiux4.png', 'UI UX Design 04')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="uiux" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyauiux5.png" alt="UI UX 5" onclick="openModal(this)">
+                    </div>
+                    <h3>UI UX Design 05</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyauiux5.png', 'UI UX Design 05')">Lihat Detail</button>
+                </div>
+                <div class="feature-card service-card portfolio-item reveal-zoom" data-category="uiux" style="display: none;">
+                    <div class="service-img-wrap">
+                        <img src="../assets/karyauiux6.png" alt="UI UX 6" onclick="openModal(this)">
+                    </div>
+                    <h3>UI UX Design 06</h3>
+                    <button class="btn btn-primary-hero service-btn" onclick="openModalByImg('../assets/karyauiux6.png', 'UI UX Design 06')">Lihat Detail</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL POPUP DETAIL FOTO -->
+    <div id="imageModal" class="image-modal" onclick="closeModal()">
+        <div class="image-modal-content" onclick="event.stopPropagation()">
+            <span class="image-modal-close" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle">Detail Portofolio</h3>
+            <img id="modalImage" src="" alt="Detail Gambar">
+        </div>
+    </div>
+
+    <!-- DIBALIK LAYAR KAMI / WORKFLOW -->
+    <section class="workflow-section">
+        <div class="container text-center">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Dibalik Layar Kami</h2>
+                <p class="section-desc">Bagaimana kami menghasilkan karya berkualitas untuk Anda?</p>
+            </div>
+
+            <div class="workflow-grid">
+                <div class="workflow-card reveal-left">
+                    <div class="workflow-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </div>
+                    <h3>1. Riset & Konsep</h3>
+                    <p>Kami tidak asal desain. Kami pelajari industri, kompetitor, dan target audiens Anda untuk menemukan angle visual terbaik.</p>
+                </div>
+                <div class="workflow-card reveal-up">
+                    <div class="workflow-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    </div>
+                    <h3>2. Sketsa & Eksplorasi</h3>
+                    <p>Tim kreatif kami membuat berbagai alternatif sketsa dan layout untuk memastikan ide tervisualisasi dengan sempurna.</p>
+                </div>
+                <div class="workflow-card reveal-right">
+                    <div class="workflow-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                    </div>
+                    <h3>3. Finalisasi Detail</h3>
+                    <p>Sentuhan akhir, pemilihan warna presisi, dan typography adjustment untuk hasil yang memukau dan profesional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+        <div class="container text-center reveal-zoom">
+            <h2>Suka dengan Karya Kami?</h2>
+            <p>Jangan biarkan ide brilian Anda menguap begitu saja. Mari wujudkan visual brand yang kuat bersama Media Integrasi sekarang juga.</p>
+            <a href="layanan.html" class="btn btn-light">LIHAT PAKET HARGA <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 6px;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Media Integrasi</h3>
+                <p>Partner solusi digital terpercaya untuk pertumbuhan bisnis Anda.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="beranda.html">Beranda</a></li>
+                    <li><a href="layanan.html">Layanan</a></li>
+                    <li><a href="portofolio.html">Portofolio</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kontak</h4>
+                <p>6285-700-222-393</p>
+                <p>admin@mediaintegrasi.com</p>
+                <p>Pemalang, Indonesia</p>
+            </div>
+            <div class="footer-col">
+                <h4>Sosial</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/mediaintegrasi" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                    <a href="https://facebook.com/mediaintegrasikreasinusantara" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="https://www.mediaintegrasi.com/" target="_blank" rel="noopener noreferrer" aria-label="Website Resmi">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Media Integrasi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Kembali ke atas">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <script src="../script.js"></script>
+</body>
+</html>
